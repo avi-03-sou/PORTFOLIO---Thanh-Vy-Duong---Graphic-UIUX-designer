@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img">
-  <rect width="720" height="720" fill="#9bd8e7"/>
-  <rect x="46" y="48" width="628" height="624" rx="28" fill="#fff9ed"/>
-  <rect x="69" y="72" width="582" height="132" rx="18" fill="#1d2028"/>
-  <text x="94" y="117" fill="#d8f36c" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">SOCIAL CLUB · 03</text>
-  <text x="92" y="174" fill="#fff9ed" font-family="Arial,sans-serif" font-size="43" font-weight="900" letter-spacing="-1">GOOD MOOD ONLY</text>
-  <rect x="69" y="226" width="340" height="340" rx="20" fill="#eb7962"/>
-  <text x="92" y="362" fill="#fff9ed" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-4">GOOD</text>
-  <text x="92" y="445" fill="#d8f36c" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-4">MOOD</text>
-  <path d="M94 485h246" stroke="#1d2028" stroke-width="9" stroke-linecap="round"/>
-  <rect x="430" y="226" width="221" height="160" rx="20" fill="#d8f36c"/>
-  <text x="456" y="270" fill="#1d2028" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">A LITTLE BRIGHTER</text>
-  <path d="M466 326h138M466 350h96" stroke="#1d2028" stroke-width="8" stroke-linecap="round"/>
-  <rect x="430" y="405" width="221" height="161" rx="20" fill="#f3c951"/>
-  <path d="M470 446h140M470 474h107M470 502h122" stroke="#1d2028" stroke-width="8" stroke-linecap="round"/>
-  <text x="72" y="624" fill="#1d2028" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">CAMPAIGN SYSTEM / SOCIAL GRAPHICS</text>
+  <rect width="720" height="720" fill="#A9C9DC"/>
+  <rect x="46" y="48" width="628" height="624" rx="28" fill="#F2F5F6"/>
+  <rect x="69" y="72" width="582" height="132" rx="18" fill="#25323C"/>
+  <text x="94" y="117" fill="#B5C77A" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">SOCIAL CLUB · 03</text>
+  <text x="92" y="174" fill="#F2F5F6" font-family="Arial,sans-serif" font-size="43" font-weight="900" letter-spacing="-1">GOOD MOOD ONLY</text>
+  <rect x="69" y="226" width="340" height="340" rx="20" fill="#C9827B"/>
+  <text x="92" y="362" fill="#F2F5F6" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-4">GOOD</text>
+  <text x="92" y="445" fill="#B5C77A" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-4">MOOD</text>
+  <path d="M94 485h246" stroke="#25323C" stroke-width="9" stroke-linecap="round"/>
+  <rect x="430" y="226" width="221" height="160" rx="20" fill="#B5C77A"/>
+  <text x="456" y="270" fill="#25323C" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">A LITTLE BRIGHTER</text>
+  <path d="M466 326h138M466 350h96" stroke="#25323C" stroke-width="8" stroke-linecap="round"/>
+  <rect x="430" y="405" width="221" height="161" rx="20" fill="#D6B66C"/>
+  <path d="M470 446h140M470 474h107M470 502h122" stroke="#25323C" stroke-width="8" stroke-linecap="round"/>
+  <text x="72" y="624" fill="#25323C" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">CAMPAIGN SYSTEM / SOCIAL GRAPHICS</text>
 </svg>
