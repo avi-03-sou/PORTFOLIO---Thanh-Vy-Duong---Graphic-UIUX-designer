@@ -27,9 +27,7 @@ const projectDetails = [
     key: "cheesebunny",
     category: "brand",
     number: "01",
-    image: "/images/cheesebunny-project.webp",
     url: "https://www.behance.net/gallery/250226881/CheeseBunny-Dessert-Brand-Identity",
-    alt: "CheeseBunny dessert packaging with a bunny mascot, stickers, pastries, and colorful identity elements",
     role: "Brand identity · Packaging",
     tools: ["Adobe Illustrator", "Photoshop", "InDesign"],
   },
@@ -37,9 +35,7 @@ const projectDetails = [
     key: "onoff",
     category: "digital",
     number: "02",
-    image: "/images/onoff-project.webp",
     url: "https://do-an-e-commerce.netlify.app/",
-    alt: "ON&OFF lighting shop interface displayed on desktop and mobile beside sculptural lamps",
     role: "UI/UX · Responsive web",
     tools: ["Figma", "VS Code", "HTML / CSS"],
   },
@@ -603,23 +599,9 @@ function Portfolio() {
           <div className="project-grid">
             {visibleProjects.map((project) => {
               const card = translations[language].projects.cards[project.key];
-              const alt = language === "en" ? project.alt : `${card.name} — ${card.descriptor}`;
 
               return (
                 <Reveal key={project.key} className="project-card card-surface card-hover rounded-3xl border border-border bg-card">
-                  <a
-                    className="project-image-frame"
-                    href={project.url}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    aria-label={`${t.projects.openProject}: ${card.name}`}
-                  >
-                    <img src={project.image} alt={alt} className="project-image" loading="lazy" />
-                    <span className="project-image-index">{project.number} / 02</span>
-                    <span className="project-image-arrow" aria-hidden="true">
-                      <ArrowUpRight />
-                    </span>
-                  </a>
                   <div className="project-card-body">
                     <div className="project-card-topline">
                       <span className="project-category">{card.category}</span>
