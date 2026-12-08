@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img">
+  <rect width="720" height="720" fill="#1d2028"/>
+  <text x="48" y="70" fill="#d8f36c" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">INTERFACE STUDY · 04</text>
+  <rect x="46" y="104" width="628" height="554" rx="26" fill="#fff9ed"/>
+  <rect x="70" y="128" width="580" height="52" rx="14" fill="#f1eee6"/>
+  <rect x="88" y="145" width="76" height="18" rx="9" fill="#1d2028"/>
+  <circle cx="606" cy="154" r="9" fill="#eb7962"/>
+  <circle cx="578" cy="154" r="9" fill="#d8f36c"/>
+  <rect x="70" y="202" width="580" height="208" rx="20" fill="#d8f36c"/>
+  <text x="98" y="247" fill="#1d2028" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">A CLEARER WAY TO BEGIN</text>
+  <text x="96" y="308" fill="#1d2028" font-family="Arial,sans-serif" font-size="45" font-weight="900" letter-spacing="-2">Make it simple.</text>
+  <rect x="98" y="340" width="142" height="42" rx="21" fill="#1d2028"/>
+  <text x="169" y="367" text-anchor="middle" fill="#fff9ed" font-family="Arial,sans-serif" font-size="12" font-weight="700">GET STARTED</text>
+  <rect x="70" y="432" width="276" height="190" rx="18" fill="#9bd8e7"/>
+  <rect x="364" y="432" width="286" height="190" rx="18" fill="#f3c951"/>
+  <path d="M94 478h142M94 505h105M94 566h198" stroke="#1d2028" stroke-width="8" stroke-linecap="round"/>
+  <rect x="392" y="466" width="82" height="82" rx="18" fill="#fff9ed"/>
+  <path d="M414 515l17-24 14 15 15-23" fill="none" stroke="#eb7962" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M498 476h119M498 503h97M498 530h111" stroke="#1d2028" stroke-width="8" stroke-linecap="round"/>
+</svg>

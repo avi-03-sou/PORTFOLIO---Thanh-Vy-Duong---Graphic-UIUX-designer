@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img">
+  <rect width="720" height="720" fill="#d8f36c"/>
+  <path d="M40 70h640M40 650h640" stroke="#1d2028" stroke-width="2" opacity=".3"/>
+  <text x="52" y="120" fill="#1d2028" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">LETTERFORM LAB · 02</text>
+  <text x="34" y="374" fill="#1d2028" font-family="Arial,sans-serif" font-size="206" font-weight="900" letter-spacing="-19">TYPE</text>
+  <text x="42" y="560" fill="#eb7962" font-family="Arial,sans-serif" font-size="175" font-weight="900" letter-spacing="-12">PLAY</text>
+  <path d="M570 160l18 32 37-9-19 32 25 28-38-4-14 36-9-37-38-8 33-18z" fill="#fff9ed" stroke="#1d2028" stroke-width="5" stroke-linejoin="round"/>
+  <text x="54" y="618" fill="#1d2028" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">SCALE / RHYTHM / CHARACTER</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img">
+  <rect width="960" height="720" fill="#eb7962"/>
+  <path d="M0 90h960M0 632h960" stroke="#1d2028" stroke-width="2" opacity=".35"/>
+  <rect x="54" y="52" width="108" height="34" rx="17" fill="#d8f36c"/>
+  <text x="108" y="75" text-anchor="middle" fill="#1d2028" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">STUDIO NOTES</text>
+  <text x="54" y="250" fill="#fff9ed" font-family="Arial,sans-serif" font-size="130" font-weight="900" letter-spacing="-7">MAKE</text>
+  <text x="54" y="382" fill="#1d2028" font-family="Arial,sans-serif" font-size="130" font-weight="900" letter-spacing="-7">ROOM</text>
+  <text x="54" y="514" fill="#fff9ed" font-family="Arial,sans-serif" font-size="130" font-weight="900" letter-spacing="-7">FOR MORE</text>
+  <path d="M704 168l54 18-37 42 54 20-28 47" fill="none" stroke="#d8f36c" stroke-width="17" stroke-linecap="square"/>
+  <path d="M758 473h130M758 504h92M758 535h110" stroke="#1d2028" stroke-width="8" stroke-linecap="round"/>
+  <text x="54" y="674" fill="#1d2028" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">CURIOSITY / POSSIBILITY / PLAY</text>
+  <text x="905" y="674" text-anchor="end" fill="#1d2028" font-family="Arial,sans-serif" font-size="15" font-weight="700">01—04</text>
+</svg>
